@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?><project-modules id="moduleCoreId" project-version="1.5.0">
+    <wb-module deploy-name="SpringBootMs-API-GateWay">
+        <property name="context-root" value="SpringBootMs-API-GateWay"/>
+        <property name="java-output-path" value="/SpringBootMs-API-GateWay/target/classes"/>
+    </wb-module>
+</project-modules>
